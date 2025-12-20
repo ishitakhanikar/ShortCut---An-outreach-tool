@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+OA/
+venv/
+env/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+# Node
+node_modules/
+
+# Model files (if any)
+models/
+*.bin
+*.gguf
+*.safetensors

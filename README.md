@@ -15,6 +15,13 @@ The system is built with a **Next.js + Tailwind CSS frontend** and a **FastAPI +
 This document explains the project end‑to‑end: architecture, setup, configuration, pipeline logic, and operational considerations.
 
 ---
+## Tech Stack
+
+- Backend: Python (FastAPI, local LLMs)
+- Frontend: TypeScript (Next.js)
+- Models: Locally hosted language models
+
+---
 
 ## System Architecture
 
